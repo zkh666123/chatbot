@@ -1,0 +1,90 @@
+.chatbox-wrap {
+  margin-top: 10px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 10px 14px;
+  border-radius: 18px;
+}
+
+.search-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 8px 6px;
+  font-size: 16px;
+}
+
+.chatbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chatbox-actions img {
+  width: 21px;
+}
+
+.send-btn,
+.voice-btn {
+  border: none;
+  background: #e2e8f0;
+  border-radius: 999px;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.send-btn img,
+.voice-btn img {
+  width: 18px;
+}
+
+.send-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.send-btn.stop {
+  width: auto;
+  padding: 0 12px;
+  font-size: 12px;
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.voice-btn.recording {
+  animation: pulse-recording 1.2s infinite;
+}
+
+.chatbox-meta {
+  margin-top: 10px;
+  color: #64748b;
+  font-size: 12px;
+  text-align: center;
+}
+
+@keyframes pulse-recording {
+  0% {
+    transform: scale(1);
+    background: #fecaca;
+  }
+  50% {
+    transform: scale(1.08);
+    background: #fca5a5;
+  }
+  100% {
+    transform: scale(1);
+    background: #fecaca;
+  }
+}
