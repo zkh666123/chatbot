@@ -1,4 +1,4 @@
-# yuan-AIChat
+# cohol-AIChat
 
 一个基于React构建的现代化AI聊天应用，支持DeepSeek API接入，提供流畅的聊天体验。
 
